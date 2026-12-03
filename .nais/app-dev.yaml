@@ -23,8 +23,8 @@ spec:
     initialDelay: 30
     timeout: 1
   replicas: # Optional. Set min = max to disable autoscaling.
-    min: 1 # minimum number of replicas.
-    max: 1 # maximum number of replicas.
+    min: 0 # minimum number of replicas.
+    max: 0 # maximum number of replicas.
   leaderElection: true
   # Compare this value with the $HOSTNAME to see if the current instance is the leader
   preStopHookPath: "" # Optional. A HTTP GET will be issued to this endpoint at least once before the pod is terminated.
