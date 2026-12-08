@@ -21,11 +21,11 @@
     <properties>
         <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <kotlin.version>2.4.21</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <spring-boot.version>4.1.1</spring-boot.version>
 
         <!-- Dependency Versions -->
-        <mockk.version>1.14.11</mockk.version>
+        <mockk.version>1.14.13</mockk.version>
         <springdoc.version>3.2.0</springdoc.version>
         <nav-foedselsnummer.version>1.0-SNAPSHOT.6</nav-foedselsnummer.version>
         <felles.version>4.20261026180911_c3ff6d9</felles.version>
