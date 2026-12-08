@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
@@ -21,19 +21,19 @@
     <properties>
         <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <kotlin.version>2.4.21</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <spring-boot.version>4.1.1</spring-boot.version>
 
         <!-- Dependency Versions -->
         <mockk.version>1.14.11</mockk.version>
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
         <nav-foedselsnummer.version>1.0-SNAPSHOT.6</nav-foedselsnummer.version>
-        <felles.version>4.20261026180911_c3ff6d9</felles.version>
-        <kontrakter.version>4.0_20261101220042_fc030be</kontrakter.version>
+        <felles.version>4.20261204101615_9511bdb</felles.version>
+        <kontrakter.version>4.0_20261206141713_20ad168</kontrakter.version>
         <coroutines.version>1.11.0</coroutines.version>
         <okhttp3.version>5.5.1</okhttp3.version>
         <testcontainers-oracle.version>2.0.5</testcontainers-oracle.version>
-        <ojdbc.version>23.26.3.0.0</ojdbc.version>
+        <ojdbc.version>23.26.4.0.0</ojdbc.version>
         <logstash-logback-encoder.version>9.0</logstash-logback-encoder.version>
 
     </properties>
